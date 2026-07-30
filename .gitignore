@@ -1,0 +1,29 @@
+# IDE / Editor config
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / Secret configuration files
+.env
+.env.*
+config.local.php
+secrets.php
+
+# Log files
+*.log
+
+# Temporary & Cache files
+scratch/
+tmp/
+*.tmp
+~$*.docx
+~$*.xlsx
+~$*.pptx
